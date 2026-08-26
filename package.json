@@ -1,0 +1,38 @@
+{
+  "name": "family-savings-app",
+  "version": "1.0.0",
+  "description": "Family Self-Help and Savings Group (SHG) Web Application",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "seed": "node server/seed.js",
+    "clear": "node server/clear_members.js",
+    "test": "node --test server/__tests__/api.test.js",
+    "build": "npm --prefix client run build",
+    "client:dev": "npm --prefix client run dev",
+    "server:dev": "node server/index.js"
+  },
+  "keywords": [
+    "family-savings",
+    "self-help-group",
+    "chit-fund",
+    "savings-circle",
+    "sqlite",
+    "express",
+    "react",
+    "tailwind"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.4"
+  }
+}
